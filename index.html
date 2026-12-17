@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mini Counter</title>
+    <style>
+      <body {
+        marign: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #0b0f0c;
+        color: #ffffff;
+        font-family: sans-serif;
+      }
+
+    .card {
+      background: #141c17;
+      padding: 30px 40px;
+      border-radius: 16px;
+      text-align; center;
+      border: 1px solid #25362b;
+    }
+    h1 {
+      font-size: 64px;
+      margin: 10px 0 25px;
+      color: #25d366;
+    }
+    button {
+      padding: 12px 24px;
+      font-size: 18px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      margin: 0 5px;
+      font-weight: bold;
+    }
+    .add {
+      background-color: #25d366;
+      color: #000000;
+    }
+    .reset {
+      background-color: #2a2f32;
+      color: #ffffff;
+    }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div>COUNT</div>
+      <h1 id="num">0</h1>
+      <button class="add" onclick="count(1)">1</button>
+      <button class="reset" onclick="count(0)">Reset</button>
+    </div>
+
+    <script>
+      let total = 0;
+      function count(val) {
+        total = val === 0 ? 0 : total + val;
+        document.getElementById('num'). innerText = total;
+      }
+    </script>
+  </body>
+</html>
